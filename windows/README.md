@@ -1,0 +1,1 @@
+This folder holds the WebView2 host and MSIX build script for Moza Simplify Fractions. The manifest identity is aligned to the reserved identity MozaCreator.MozaSimplifyFractions (Moza Simplify Fractions). Build with .github/workflows/build-msix.yml (workflow_dispatch) on a Windows runner.
